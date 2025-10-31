@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'org.jetbrains.intellij' version '1.15.0' // плагин для разработки IntelliJ
+}
+
+group 'com.example'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17) // используем JDK 17
+    }
+}
+
+intellij {
+    version = '2023.2'
+    plugins = [] // можно добавить плагины, если нужно
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}

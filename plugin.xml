@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.example.plugin-emrikh</id>
+    <name>Приветственный плагин</name>
+    <version>1.0</version>
+    <vendor>Олег</vendor>
+
+    <description>
+        Мини-плагин, который показывает сообщение "Добрый день! Хорошей работы!".
+    </description>
+
+    <actions>
+        <action id="HelloAction"
+                class="com.example.HelloAction"
+                text="Сказать Добрый день"
+                description="Показать приветственное сообщение"/>
+    </actions>
+</idea-plugin>
